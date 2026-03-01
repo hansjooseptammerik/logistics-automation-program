@@ -1,0 +1,7 @@
+NOTICE
+
+This repository is a portfolio/demo release.
+
+- The backend PDF parsing is intentionally limited to bundled demo invoices.
+- Production parsing logic and vendor-specific rules are intentionally excluded.
+- Any resemblance to real company/vendor documents in older private versions is removed from this demo.
